@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Programador <br>📚 Sou técnico em Mecatrõnica e atualmente estou cursando Desenvolvimento de Sistemas<br>🎯 Meu objetivo é: Faculdade de Sistemas da Programação<br>🎲 Espero aprender e ensinar com o meu perfil</p>
+<p align="left">✨ Programador <br>📚 Sou técnico em Mecatrõnica e atualmente estou cursando Desenvolvimento de Sistemas<br>🎯 Meu objetivo é: Faculdade de Análise e Desenvolvimento de Sistemas<br>🎲 Espero aprender e ensinar com o meu perfil</p>
 
 ###
 
